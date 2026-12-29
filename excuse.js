@@ -2,7 +2,7 @@ const excuses = [
     "I forgot to set my alarm.",
     "My dog ate my homework.",
     "I was abducted by aliens.",
-    "My computer crashed.",
+    "My computer crashed."
     //"I have a prior commitment."
 ];
 
